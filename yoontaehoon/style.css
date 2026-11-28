@@ -1,0 +1,135 @@
+/*
+Theme Name: Yoon Taehoon
+Theme URI: https://yoontaehoon.kr
+Author: Yoon Taehoon
+Author URI: https://yoontaehoon.kr
+Description: Lightweight Korean-ready Full Site Editing (FSE) block theme with Portfolio CPT, Contact Form 7 support, and Rank Math / JSON-LD SEO & AEO support.
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 8.0
+Version: 0.1.0
+Update URI: https://github.com/yoonkijwaljwal/YOONTAEHOON.KR
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: yoontaehoon
+Tags: full-site-editing, block-patterns, portfolio, accessibility-ready
+*/
+
+:where(a, button, input, textarea, select, summary):focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent, #1d4ed8);
+	outline-offset: 2px;
+}
+
+.yoontaehoon-site-header {
+	border-bottom: 1px solid var(--wp--preset--color--border, #e5e7eb);
+}
+
+.yoontaehoon-site-footer {
+	border-top: 1px solid var(--wp--preset--color--border, #e5e7eb);
+}
+
+.yoontaehoon-faq .wp-block-details {
+	border-top: 1px solid var(--wp--preset--color--border, #e5e7eb);
+	padding: var(--wp--preset--spacing--30, 1rem) 0;
+}
+
+.yoontaehoon-faq .wp-block-details:last-child {
+	border-bottom: 1px solid var(--wp--preset--color--border, #e5e7eb);
+}
+
+.yoontaehoon-faq .wp-block-details > summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.yoontaehoon-portfolio-card {
+	border: 1px solid var(--wp--preset--color--border, #e5e7eb);
+	border-radius: 6px;
+	overflow: hidden;
+	background-color: var(--wp--preset--color--base, #ffffff);
+}
+
+.yoontaehoon-portfolio-meta:empty {
+	display: none;
+}
+
+/* Contact Form 7 placeholder styling (does not alter CF7 DOM or JS behavior) */
+.wpcf7-form {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--30, 1rem);
+}
+
+.wpcf7-form p {
+	margin: 0;
+}
+
+.wpcf7-form label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.375rem;
+}
+
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form input[type="tel"],
+.wpcf7-form input[type="url"],
+.wpcf7-form select,
+.wpcf7-form textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.625rem 0.75rem;
+	border: 1px solid var(--wp--preset--color--border, #d1d5db);
+	border-radius: 4px;
+	font: inherit;
+	background-color: var(--wp--preset--color--base, #ffffff);
+	color: var(--wp--preset--color--contrast, #111827);
+}
+
+.wpcf7-form textarea {
+	min-height: 9rem;
+	resize: vertical;
+}
+
+.wpcf7-form input[type="submit"] {
+	cursor: pointer;
+	padding: 0.75rem 1.5rem;
+	border: 0;
+	border-radius: 4px;
+	font: inherit;
+	font-weight: 600;
+	background-color: var(--wp--preset--color--contrast, #111827);
+	color: var(--wp--preset--color--base, #ffffff);
+}
+
+.wpcf7-form input[type="submit"]:hover {
+	opacity: 0.9;
+}
+
+.wpcf7-form .wpcf7-not-valid-tip {
+	display: block;
+	margin-top: 0.25rem;
+	font-size: 0.875rem;
+	color: #b91c1c;
+}
+
+.wpcf7-form .wpcf7-response-output {
+	margin: 0;
+	padding: 0.75rem 1rem;
+	border-radius: 4px;
+}
+
+.wpcf7-form .wpcf7-acceptance label {
+	display: inline-flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+	font-weight: 400;
+	font-size: 0.875rem;
+	line-height: 1.5;
+	cursor: pointer;
+}
+
+.wpcf7-form .wpcf7-acceptance input[type="checkbox"] {
+	margin-top: 0.25rem;
+	flex-shrink: 0;
+}
